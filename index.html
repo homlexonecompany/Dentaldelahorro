@@ -193,8 +193,24 @@ nav.main a:hover{background:var(--blue-l);color:var(--blue)}
   .items{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pfoot{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:auto}
   .pfoot small{text-align:left}
-  .pbody{grid-template-rows:none;align-content:center;padding:40px 44px}
-  .pfoot{margin-top:10px}
+  .pbody{grid-template-rows:none;align-content:center;padding:32px 40px;gap:14px}
+  .pfoot{margin-top:6px}
+}
+/* PC: cada panel mide lo que su contenido (sin huecos), foto con altura mínima */
+@media(min-width:1000px){
+  .panel{display:none;grid-area:auto;opacity:1;visibility:visible;transform:none;transition:none}
+  .panel.on{display:grid;animation:pfade .45s var(--ease) both}
+  .panel .art{min-height:400px}
+}
+@keyframes pfade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* PC: espaciado más compacto entre secciones */
+@media(min-width:1000px){
+  .band{padding:64px 0;scroll-margin-top:-52px}
+  .sec-head{margin-bottom:28px;gap:12px}
+  .hero{padding:36px 0 0}
+  .trust{margin-top:36px;padding-bottom:48px}
+  .tabs{margin-bottom:18px}
+  .vid{flex-basis:230px;max-width:230px}
 }
 
 /* cómo agendar */
