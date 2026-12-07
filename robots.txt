@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dentaldelahorrolanding.vercel.app/sitemap.xml
+Sitemap: https://www.dentaldelahorromexicosonrieconbrackets.com/sitemap.xml
