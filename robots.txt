@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dentaldelahorrolanding.vercel.app/sitemap.xml
