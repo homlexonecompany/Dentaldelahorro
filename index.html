@@ -592,15 +592,8 @@ nav.main a:hover{background:var(--blue-l);color:var(--blue)}
 .rv-note{margin-top:14px;text-align:center;color:var(--muted);font-size:14px}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(min-width:761px){.rv{width:340px;padding:24px}.rv blockquote{font-size:16px}.mq-track{animation-duration:70s}}
-/* PC: opiniones en cuadrícula alineada con el título, sin tarjetas cortadas */
-@media(min-width:1000px){
-  .mq{margin:0;padding:6px 0 0;overflow:visible;-webkit-mask-image:none;mask-image:none}
-  .mq-track{animation:none;width:auto;transform:none}
-  .mq-set{flex-wrap:wrap;justify-content:center;gap:20px;padding:0}
-  .mq-set[aria-hidden]{display:none}
-  .rv{width:auto;flex:0 0 calc((100% - 60px)/4)}
-  .rv-note{margin-top:28px}
-}
+/* PC: las opiniones siguen pasando como banda, como en celular */
+@media(min-width:1000px){.rv-note{margin-top:28px}}
 
 /* cierre y pie */
 .close{background:var(--blue);color:#fff;position:relative;overflow:hidden;text-align:center}
