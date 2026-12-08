@@ -761,7 +761,6 @@ nav.main a:hover{background:var(--blue-l);color:var(--blue)}
 .panel .art .aph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .panel.on .art .aph{animation:zoomout 1.4s var(--ease) both}
 @media(max-width:999px){.panel .art:has(.aph){aspect-ratio:4/3}}
-.panel .art .ilus{position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.88);color:var(--navy);font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px}
 .panel .art svg{position:absolute;inset:0;width:100%;height:100%}
 .panel .art .tag{position:absolute;left:14px;top:14px;background:var(--fuc);color:#fff;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px}
 .pbody{padding:22px 18px 22px;display:grid;gap:16px;align-content:start}
@@ -1397,7 +1396,7 @@ let activeCat = 'ortodoncia';
 function renderCatalog() {
   $('tabs').innerHTML = CATS.map(c => `<button type="button" class="tab" role="tab" id="tab-${c.key}" aria-controls="pn-${c.key}" aria-selected="${c.key === activeCat}" tabindex="${c.key === activeCat ? 0 : -1}" data-tab="${c.key}"><i>${ICONS[c.key]}</i>${esc(c.short)}${c.star ? '<span class="star" title="Especialidad"></span>' : ''}</button>`).join('');
   $('panels').innerHTML = CATS.map(c => `<div class="panel${c.key === activeCat ? ' on' : ''}" role="tabpanel" id="pn-${c.key}" aria-labelledby="tab-${c.key}"${c.key === activeCat ? '' : ' inert'}>
-    <div class="art">${c.photo ? `<img class="aph" src="${esc(c.photo)}" alt="${esc(c.title)} en Dental del Ahorro" loading="lazy" style="object-position:${esc(c.photoPos || '50% 50%')}"><span class="ilus">Imagen ilustrativa</span>` : `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${ART[c.key]()}</svg>`}${c.star ? '<span class="tag">Especialidad principal</span>' : ''}</div>
+    <div class="art">${c.photo ? `<img class="aph" src="${esc(c.photo)}" alt="${esc(c.title)} en Dental del Ahorro" loading="lazy" style="object-position:${esc(c.photoPos || '50% 50%')}">` : `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${ART[c.key]()}</svg>`}${c.star ? '<span class="tag">Especialidad principal</span>' : ''}</div>
     <div class="pbody">
       <span class="count">${c.items.length} ${c.items.length === 1 ? 'tratamiento' : 'tratamientos'}</span>
       <h3 style="font-size:clamp(24px,2.6vw,30px)">${esc(c.title)}</h3>
